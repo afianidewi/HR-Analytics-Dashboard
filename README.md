@@ -28,7 +28,7 @@ Data Visualization: Power BI
 
 2. Gender Distribution
 	- Male and female employees are nearly balanced (10.8K males vs 9.9K females).
-	- A small proportion (~0.6K) identify as non-conforming.
+	- A small proportion (0.6K) identify as non-conforming.
 
 3. Age Group Trends
 	- Majority of employees are in the 36–46 age group, followed by 25–35.
